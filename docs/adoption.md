@@ -91,9 +91,8 @@ module instead.
 ## 4. Check compatibility
 
 - Lazurio on the Environment runs Apps declared with `lazurio.runtime.v1` and
-  `lazurio.preparation.v1` and fetches the Bun the App pins (`packageManager`,
-  `bun@1.4.4` in this release). `lazurio module list <Organization> --json`
-  must list the Organization's modules.
+  `lazurio.preparation.v1` and provides Bun. `lazurio module list
+  <Organization> --json` must list the Organization's modules.
 - The App is static (`build_output: "dist"`) and declares no secrets and no
   siblings, so it needs nothing from the target besides a port of its pool.
 
