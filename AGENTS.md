@@ -91,8 +91,9 @@ stay publishable:
   Marketplace screens in `docs/screenshots/cs/` and `docs/screenshots/en/`,
   the same shots;
 - the App stays generation `app/v2` on the content stack profile with exact
-  versions; tool versions change only in a stack profile release or a
-  generation change ([`docs/extending.md`](docs/extending.md));
+  versions; tool versions except Bun, which moves on its own, change only in a
+  stack profile release or a generation change
+  ([`docs/extending.md`](docs/extending.md));
 - a change that adopted modules must follow in their own files (the shape of
   `knowledgebase.json` or of the frontmatter, moved files) is a major release
   and says what to do in `CHANGELOG.md`;

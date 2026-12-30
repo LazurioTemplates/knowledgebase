@@ -26,8 +26,8 @@ the person's instruction. LazurioTemplates publishes the template.
 - App generation `app/v2`: no data layer of its own; the content lies beside
   the App in `data/v2/` with a structure the App checks.
 - Stack profile [`content@2027.04`](https://github.com/Lazurio/LazurioPlatform/blob/main/docs/stack-profiles.md#content):
-  Bun 1.4.4, Astro 7.4.5, Starlight 0.42.8, TypeScript 6.0.3, Biome 2.6.4,
-  every version exact.
+  Astro 7.4.5, Starlight 0.42.8, TypeScript 6.0.3, Biome 2.6.4,
+  every version exact, Bun as `packageManager` pins it.
 - Czech and English: the interface, the structure and the example in both
   languages. The knowledge base is written and shown in one of them, the
   language of Lazurio for the Organization, Czech by default

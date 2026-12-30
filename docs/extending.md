@@ -24,7 +24,7 @@ its content rules read links with:
 
 | Tool | Version | Why |
 | --- | --- | --- |
-| Bun (`packageManager`, runtime, tests, tools) | 1.4.4 | The App's runtime in Lazurio; `bun test` needs no other test runner |
+| Bun (runtime, tests, tools) | `packageManager` in `app/v2/package.json` | The App's runtime in Lazurio; `bun test` needs no other test runner |
 | Astro | 7.4.5 | Static build, content collections |
 | Starlight | 0.42.8 | Documentation layout, navigation, search (Pagefind) |
 | `@astrojs/check` | 0.9.12 | Type check of `.astro` files |
@@ -41,6 +41,10 @@ its content rules read links with:
 register it: Astro renders its pages without Vite's `transformIndexHtml`,
 which `viteDevFramePlugin` needs, so the `content` profile takes the pin
 without a plugin until module-kit offers a way for Astro.
+
+Bun moves on its own, not with a profile release: `packageManager` in
+`app/v2/package.json` is its version, with `@types/bun` at the same one, and
+the CI reads it from there.
 
 Every dependency is pinned exactly (no `^` or `~`) and `bun.lock` is
 committed; the template test fails on a range. What the upgrade guides of
